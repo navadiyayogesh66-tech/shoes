@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Portal - Post a Job</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="post">
+    <header class="header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <a href="index.html">JobPortal</a>
+        </div>
+
+        <nav class="nav" data-nav>
+          <a href="index.html">Home</a>
+          <a href="jobs.html">Job Listing</a>
+          <a href="post-job.html">Job Posting</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+
+        <div class="auth-area" data-auth-area></div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <div class="grid-2">
+          <section class="card">
+            <div class="card-body">
+              <h1 class="card-title">Job Posting</h1>
+              <p class="card-subtitle">Create a new job opening</p>
+
+              <div id="postJobMessage" class="message" hidden></div>
+
+              <form id="postJobForm" class="form" style="margin-top: 12px;">
+                <div class="field">
+                  <label class="label" for="jobTitle">Job title *</label>
+                  <input class="input" id="jobTitle" type="text" required />
+                </div>
+
+                <div class="field">
+                  <label class="label" for="jobCompany">Company *</label>
+                  <input class="input" id="jobCompany" type="text" required />
+                </div>
+
+                <div class="field">
+                  <label class="label" for="jobLocation">Location *</label>
+                  <input class="input" id="jobLocation" type="text" required />
+                </div>
+
+                <div class="field">
+                  <label class="label" for="jobType">Job type *</label>
+                  <select class="select" id="jobType" required>
+                    <option value="" selected disabled>Select</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Part-time">Part-time</option>
+                    <option value="Internship">Internship</option>
+                    <option value="Contract">Contract</option>
+                    <option value="Remote">Remote</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label class="label" for="jobSalary">Salary (optional)</label>
+                  <input class="input" id="jobSalary" type="text" placeholder="e.g. 6 LPA / $80k" />
+                </div>
+
+                <div class="field">
+                  <label class="label" for="jobDescription">Description *</label>
+                  <textarea class="textarea" id="jobDescription" required></textarea>
+                </div>
+
+                <button class="btn" type="submit">Publish job</button>
+
+                <p class="helper">* Required fields.</p>
+              </form>
+            </div>
+          </section>
+
+          <aside class="card">
+            <div class="card-body">
+              <h2 class="card-title">Tips</h2>
+              <p class="card-subtitle">Write a clear job post</p>
+
+              <div style="display: grid; gap: 10px; margin-top: 14px;">
+                <div class="message">
+                  Use a specific title (example: “Frontend Developer”).
+                </div>
+                <div class="message">
+                  Add key requirements and responsibilities.
+                </div>
+                <div class="message">
+                  Mention location + job type clearly.
+                </div>
+              </div>
+
+              <div style="margin-top: 14px;">
+                <a class="btn secondary" href="jobs.html">View Job Listing</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>JobPortal</span>
+        <a class="small" href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

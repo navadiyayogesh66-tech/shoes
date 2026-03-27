@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Portal - Register</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="register">
+    <header class="header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <a href="index.html">JobPortal</a>
+        </div>
+
+        <nav class="nav" data-nav>
+          <a href="index.html">Home</a>
+          <a href="jobs.html">Job Listing</a>
+          <a href="post-job.html">Job Posting</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+
+        <div class="auth-area" data-auth-area></div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <section class="card" style="max-width: 520px; margin: 0 auto;">
+          <div class="card-body">
+            <h1 class="card-title">Register</h1>
+            <p class="card-subtitle">Create a new account</p>
+
+            <div id="registerMessage" class="message" hidden></div>
+
+            <form id="registerForm" class="form" style="margin-top: 12px;">
+              <div class="field">
+                <label class="label" for="regName">Full name</label>
+                <input class="input" id="regName" name="name" type="text" autocomplete="name" required />
+              </div>
+
+              <div class="field">
+                <label class="label" for="regEmail">Email</label>
+                <input class="input" id="regEmail" name="email" type="email" autocomplete="email" required />
+              </div>
+
+              <div class="field">
+                <label class="label" for="regPassword">Password</label>
+                <input
+                  class="input"
+                  id="regPassword"
+                  name="password"
+                  type="password"
+                  autocomplete="new-password"
+                  minlength="6"
+                  required
+                />
+                <div class="helper">Minimum 6 characters.</div>
+              </div>
+
+              <div class="field">
+                <label style="display: flex; gap: 10px; align-items: flex-start;">
+                  <input id="regAccept" type="checkbox" />
+                  <span class="helper">
+                    I accept the <a href="terms.html">Terms &amp; Conditions</a>
+                  </span>
+                </label>
+              </div>
+
+              <button class="btn" type="submit">Create account</button>
+
+              <p class="helper">
+                Already have an account?
+                <a href="login.html">Login</a>
+              </p>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>JobPortal</span>
+        <a class="small" href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Portal - Job Listing</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="jobs">
+    <header class="header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <a href="index.html">JobPortal</a>
+        </div>
+
+        <nav class="nav" data-nav>
+          <a href="index.html">Home</a>
+          <a href="jobs.html">Job Listing</a>
+          <a href="post-job.html">Job Posting</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+
+        <div class="auth-area" data-auth-area></div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <section class="card">
+          <div class="card-body">
+            <div class="jobs-toolbar">
+              <div class="left">
+                <h1 class="card-title" style="margin: 0;">Job Listing</h1>
+                <span class="badge">Results: <strong id="jobsCount">0</strong></span>
+              </div>
+              <div class="right">
+                <input
+                  id="jobsQuery"
+                  class="input"
+                  type="search"
+                  placeholder="Search by title, company, location..."
+                  style="min-width: 260px;"
+                />
+                <a class="btn" href="post-job.html">Post Job</a>
+              </div>
+            </div>
+
+            <div id="jobsList" class="jobs-grid"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>JobPortal</span>
+        <a class="small" href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
